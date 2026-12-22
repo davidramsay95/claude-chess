@@ -17,13 +17,9 @@
     "better-auth": "^1.7.31"
   },
   "overrides": {
-    "@cloudflare/vitest-pool-workers": {
-      "zod": "^4.6.6",
-      "miniflare": {
-        "undici": "^7.30.1",
-        "ws": "^8.22.3"
-      }
-    },
-    "sharp": "^0.35.5"
+    "undici@7": "^7.30.1",
+    "sharp": "^0.35.5",
+    "ws": "^8.22.3",
+    "zod": "^4.6.6"
   }
 }
