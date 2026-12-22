@@ -40,3 +40,6 @@
 [submodule "games/opus_5-6_20261222"]
 	path = games/opus_5-6_20261222
 	url = https://github.com/davidramsay95/claude-chess_opus_5-6_20261222.git
+[submodule "games/sonnet_5-6_20261222"]
+	path = games/sonnet_5-6_20261222
+	url = https://github.com/davidramsay95/claude-chess_sonnet_5-6_20261222.git
