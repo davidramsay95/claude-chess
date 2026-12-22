@@ -13,6 +13,7 @@ Each game is a submodule at `games/<model>_<version>-<subversion>_<YYYYMMDD>`, b
 | Model | Released | Repository |
 |---|---|---|
 | Opus 5.6 | 2026-12-21 | [claude-chess_opus_5-6_20261222](https://github.com/davidramsay95/claude-chess_opus_5-6_20261222) |
+| Sonnet 5.6 | 2026-12-21 | [claude-chess_sonnet_5-6_20261222](https://github.com/davidramsay95/claude-chess_sonnet_5-6_20261222) |
 | Fable 5.2 | 2026-11-09 | [claude-chess_fable_5-2_20261110](https://github.com/davidramsay95/claude-chess_fable_5-2_20261110) |
 | Haiku 5.5 | 2026-10-07 | [claude-chess_haiku_5-5_20261008](https://github.com/davidramsay95/claude-chess_haiku_5-5_20261008) |
 | Sonnet 5.5 | 2026-09-28 | [claude-chess_sonnet_5-5_20260929](https://github.com/davidramsay95/claude-chess_sonnet_5-5_20260929) |
