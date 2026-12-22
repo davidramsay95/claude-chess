@@ -37,3 +37,6 @@
 [submodule "games/fable_5-2_20261110"]
 	path = games/fable_5-2_20261110
 	url = https://github.com/davidramsay95/claude-chess_fable_5-2_20261110.git
+[submodule "games/opus_5-6_20261222"]
+	path = games/opus_5-6_20261222
+	url = https://github.com/davidramsay95/claude-chess_opus_5-6_20261222.git
